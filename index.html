@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Сутки 74 — Апартаменты посуточно в Челябинске</title>
+  <link rel="stylesheet" href="style.css?v=10" />
+</head>
+<body>
+
+<header id="top-nav">
+  <div class="top-utility">
+    <div class="container util-row">
+      <div class="city-wrap">
+        <span>г. Челябинск, ул. Доватора, 1 • Заселение 24/7</span>
+        <a href="tel:+79518169305" class="header-phone">+7 (951) 816-93-05</a>
+      </div>
+      <div class="b2b-links">
+        <span>Отчётные документы с QR-кодом</span>
+        <span>•</span>
+        <span>Бесконтактный заезд</span>
+      </div>
+    </div>
+  </div>
+  <div class="container nav">
+    <a href="#" class="logo">СУТКИ<span>74</span></a>
+    <nav class="nav-links">
+      <a href="#catalog">Квартиры</a>
+      <a href="#advantages">Условия</a>
+      <a href="#calc">Калькулятор</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <div class="head-actions">
+      <a href="#calc" class="soc-pill js-tg-link" target="_blank">Telegram</a>
+      <a href="#calc" class="soc-pill js-vk-link" target="_blank">ВК</a>
+      <a href="#calc" class="btn-nav">Забронировать</a>
+    </div>
+  </div>
+</header>
+<section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-grid">
+      <div class="hero-main">
+        <h1>Уютные апартаменты посуточно в Челябинске</h1>
+        <p class="hero-sub">Заселение 24/7 по коду от двери без ожидания менеджера, свежий ремонт, парковка и полный пакет документов для командировок.</p>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <strong>5.0 ★</strong>
+            <span>Оценка на Яндекс.Картах</span>
+          </div>
+          <div class="stat-card">
+            <strong>24 / 7</strong>
+            <span>Бесконтактный заезд</span>
+          </div>
+          <div class="stat-card">
+            <strong>от 2 166 ₽</strong>
+            <span>Напрямую без комиссий</span>
+          </div>
+        </div>
+      </div>
+  
+      <div class="hero-box">
+        <strong class="hero-box-title">Быстрый подбор квартиры</strong>
+        <p class="muted-text" style="margin-bottom:14px;">Выберите даты и состав гостей, чтобы рассчитать стоимость.</p>
+        <div class="book-row" style="margin-bottom:10px;">
+          <div><label>Заезд</label><input type="date" id="h-in" class="input" /></div>
+          <div><label>Выезд</label><input type="date" id="h-out" class="input" /></div>
+        </div>
+        <div class="book-row" style="margin-bottom:14px;">
+          <div>
+            <label>Взрослых</label>
+            <select id="h-adults" class="input">
+              <option>1 взрослый</option>
+              <option selected>2 взрослых</option>
+              <option>3 взрослых</option>
+              <option>4 взрослых</option>
+            </select>
+          </div>
+          <div>
+            <label>Дети</label>
+            <select id="h-kids" class="input">
+              <option selected>Без детей</option>
+              <option>1 ребёнок</option>
+              <option>2 ребёнка</option>
+            </select>
+          </div>
+        </div>
+        <button type="button" id="hero-search-btn" class="btn-solid w-full">Показать свободные квартиры</button>
+      </div>
+    </div>
+  </section>
+  <section id="catalog" class="section section-white">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Популярные квартиры в Челябинске</h2>
+        <p>Выберите подходящий район и формат размещения. Нажмите на фото или название, чтобы открыть полноэкранную галерею квартиры.</p>
+      </div>
+  
+      <div class="catalog-controls">
+        <div class="cat-tabs" id="area-tabs">
+          <button type="button" class="pill active" data-area="Все">Все районы</button>
+          <button type="button" class="pill" data-area="Центр">Центр / Кировка</button>
+          <button type="button" class="pill" data-area="Парк Гагарина">У парка Гагарина</button>
+          <button type="button" class="pill" data-area="Северо-Запад">Северо-Запад / Арена</button>
+        </div>
+        <select id="cat-sort" class="sort-select">
+          <option value="default">По популярности</option>
+          <option value="asc">Сначала дешевле</option>
+          <option value="desc">Сначала просторнее</option>
+        </select>
+      </div>
+  
+      <div id="catalog-grid" class="cards"></div>
+    </div>
+  </section>
+  
+  <section id="advantages" class="section section-milk">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Всё продумано для отдыха и командировок</h2>
+        <p>Работаем в посуточной аренде с 2017 года и следим за каждой мелочью — от свежего белья до официальных чеков.</p>
+      </div>
+  
+      <div class="adv-grid">
+        <div class="adv-card">
+          <h3>Бесконтактное заселение 24/7</h3>
+          <p>Не нужно ждать администратора у подъезда. Персональный код от двери и подробная инструкция приходят в мессенджер в день заезда.</p>
+        </div>
+        <div class="adv-card">
+          <h3>Отчётные документы с QR-кодом</h3>
+          <p>Оформляем официальный договор, акт и кассовый чек с QR-кодом ФНС, который без вопросов принимает любая бухгалтерия.</p>
+        </div>
+        <div class="adv-card">
+          <h3>Гостиничный стандарт чистоты</h3>
+          <p>После каждого выезда проводится полная уборка, смена сатинового постельного белья, полотенец и пополнение средств гигиены.</p>
+        </div>
+        <div class="adv-card">
+          <h3>Укомплектованная кухня и Wi-Fi</h3>
+          <p>Скоростной интернет 100 Мбит/с, Smart TV, стиральная машина, фен, утюг, вся посуда, чай, кофе и питьевая вода уже в квартире.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="calc" class="section section-white">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Рассчитайте стоимость и оставьте заявку</h2>
+        <p>Укажите даты, количество взрослых и детей — мы зафиксируем цену и подтвердим заселение за 5 минут.</p>
+      </div>
+  
+      <div class="calc-grid">
+        <div class="panel">
+          <div class="field-group">
+            <label>1. Выберите категорию апартаментов</label>
+            <div class="pills" id="apt-pills">
+              <button type="button" class="pill active" data-rate="2800" data-name="Студия Комфорт">Студия Комфорт (2 800 ₽)</button>
+              <button type="button" class="pill" data-rate="3500" data-name="Евродвушка в Центре">Евродвушка Центр (3 500 ₽)</button>
+              <button type="button" class="pill" data-rate="4200" data-name="Видовые апартаменты у Парка">Видовые у Парка (4 200 ₽)</button>
+            </div>
+          </div>
+  
+          <div class="field-group">
+            <div class="range-row">
+              <span>2. Количество суток</span>
+              <strong id="days-val">3 суток</strong>
+            </div>
+            <input type="range" id="days-range" min="1" max="30" value="3" class="smooth-slider" />
+
+            <div class="range-hints">
+              <span>1 сутки</span>
+              <span>от 7 суток — скидка 10%</span>
+              <span>30 суток</span>
+            </div>
+          </div>
+  
+          <div class="field-group">
+            <label>3. Состав гостей</label>
+            <div class="pills" id="guests-pills">
+              <button type="button" class="pill active" data-extra="0" data-gname="1–2 гостя">1–2 гостя (включено)</button>
+              <button type="button" class="pill" data-extra="400" data-gname="3 гостя">3 гостя (+400 ₽/сут.)</button>
+              <button type="button" class="pill" data-extra="800" data-gname="4 гостя">4 гостя (+800 ₽/сут.)</button>
+            </div>
+          </div>
+  
+          <div class="field-group no-mb">
+            <label>4. Дополнительные пожелания</label>
+            <div class="checks-list">
+              <label><input type="checkbox" class="calc-opt" data-perday="500" /> Заезд с питомцем (+500 ₽/сутки)</label>
+              <label class="checked-card"><input type="checkbox" class="calc-opt" data-once="0" checked /> Нужны отчётные документы с QR-кодом (бесплатно)</label>
+            </div>
+          </div>
+        </div>
+  
+        <div class="summary">
+          <div>
+            <span class="muted-label">Онлайн-бронирование</span>
+            <div class="sum-price-wrap">
+              <div class="sum-price" id="total-price">8 400 ₽</div>
+              <span class="old-price" id="old-price"></span>
+            </div>
+            <p class="muted-text" id="sum-desc">Студия Комфорт • 3 сут. • 1–2 гостя</p>
+            <div class="discount-badge" id="discount-info">При бронировании от 7 суток действует скидка 10%</div>
+          </div>
+  
+          <div>
+            <form id="book-form" class="book-form">
+              <div class="book-row">
+                <div><label>Дата заезда</label><input type="date" id="b-in" class="input" required /></div>
+                <div><label>Дата выезда</label><input type="date" id="b-out" class="input" required /></div>
+              </div>
+              <div class="book-row">
+                <div>
+                  <label>Взрослых</label>
+                  <select id="b-adults" class="input">
+                    <option>1 взрослый</option>
+                    <option selected>2 взрослых</option>
+                    <option>3 взрослых</option>
+                    <option>4 взрослых</option>
+                  </select>
+                </div>
+                <div>
+                  <label>Дети</label>
+                  <select id="b-kids" class="input">
+                    <option selected>Без детей</option>
+                    <option>1 ребёнок</option>
+                    <option>2 ребёнка</option>
+                    <option>3 ребёнка</option>
+                  </select>
+                </div>
+              </div>
+              <input type="tel" id="b-phone" class="input" placeholder="Ваш телефон или @telegram" required />
+              <button type="submit" class="btn-solid w-full">Оставить заявку на бронь</button>
+              <p id="book-msg" class="ok-msg"></p>
+            </form>
+            <div class="soc-row-2">
+              <a href="#calc" class="btn-outline w-full js-tg-link" target="_blank">Написать в Telegram</a>
+              <a href="#calc" class="btn-outline w-full js-vk-link" target="_blank">Написать в ВКонтакте</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="reviews" class="section section-milk">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Отзывы наших гостей</h2>
+        <p>Средняя оценка 5.0 на Яндекс.Картах и более 500 подтверждённых отзывов на Авито и Суточно.ру.</p>
+      </div>
+  
+      <div class="reviews-grid">
+        <div class="rev-card">
+          <div class="rev-top"><strong>Крис</strong><span>Авито • 12 декабря 2026</span></div>
+          <p>«Заселялись поздно вечером, код от двери прислали заранее в телеграм, зашли за минуту без всяких ожиданий. Квартира чистая, бельё свежее, двор закрытый — машину поставили прямо у подъезда».</p>
+        </div>
+        <div class="rev-card">
+          <div class="rev-top"><strong>Кира Михайловна</strong><span>Авито • 4 декабря 2026</span></div>
+          <p>«Брали квартиру на 4 дня, всё соответствовало фото. На кухне есть нормальная посуда, чай, кофе, фен и утюг. Залог вернули на карту в день выезда сразу после уборки, спасибо!»</p>
+        </div>
+        <div class="rev-card">
+          <div class="rev-top"><strong>Олеся</strong><span>Суточно.ру • 28 ноября 2026</span></div>
+          <p>«Очень удобное расположение в центре, до Кировки пешком 5 минут. В квартире тепло и тихо, интернет быстрый. Будем приезжать в Челябинск — обязательно остановимся снова».</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="faq" class="section section-white">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Частые вопросы гостей</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Во сколько заезд и выезд?</summary>
+          <p>Стандартный заезд после 14:00, выезд до 12:00. Ранний заезд и поздний выезд возможны по согласованию при наличии свободного окна.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Как происходит бесконтактное заселение?</summary>
+          <p>В день заезда вы получаете подробную инструкцию, адрес и персональный код доступа от двери. Заехать можно в любое время суток, даже ночью.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Есть ли залог и когда он возвращается?</summary>
+          <p>Страховой депозит составляет 2 000–3 000 ₽ (при проживании с питомцем — 5 000 ₽) и возвращается на карту в день выезда после проверки квартиры горничной.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Предоставляете ли вы документы для командировочных?</summary>
+          <p>Да, мы работаем официально и оформляем полный пакет отчётных документов с кассовым чеком и QR-кодом для бухгалтерии.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  
+  <footer>
+    <div class="container foot-grid">
+      <div>
+        <div class="logo footer-logo">СУТКИ<span>74</span></div>
+        <p class="muted-text" style="margin-top:8px;">Апартаменты посуточно в Челябинске.<br>Работаем с 2017 года.</p>
+      </div>
+      <div>
+        <strong>Контакты и бронирование</strong>
+        <p class="muted-text" style="margin-top:8px;">г. Челябинск, ул. Доватора, 1<br>Тел.: <a href="tel:+79518169305">+7 (951) 816-93-05</a></p>
+      </div>
+      <div class="foot-actions">
+        <a href="#calc" class="btn-solid">Рассчитать и забронировать</a>
+        <div class="soc-row-2">
+          <a href="#calc" class="btn-outline w-full js-tg-link" target="_blank">Telegram</a>
+          <a href="#calc" class="btn-outline w-full js-vk-link" target="_blank">ВКонтакте</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <div id="qv-modal" class="modal-backdrop"></div>
+  
+  <script src="app.js?v=10"></script>
+  </body>
+  </html>
+        
