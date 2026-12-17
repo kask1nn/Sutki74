@@ -358,4 +358,9 @@
       document.getElementById("book-msg").textContent = "Заявка (" + dInEl.value + " — " + dOutEl.value + ", " + adSelect.value + ", " + document.getElementById("b-kids").value + ") принята! Менеджер свяжется за 5 минут.";
     };
   })();
+  window.addEventListener("scroll", () => {
+    if (!topNav) return;
+    topNav.classList.toggle("scrolled", window.scrollY > 60);
+    topNav.classList.toggle("mob-compact", window.innerWidth <= 768 && window.scrollY > 40);
+  }, { passive: true });
   
